@@ -1,0 +1,14 @@
+bron,regel,aantal,motivatie
+tmdb,dubbele tmdb_id verwijderd,0,tmdb_id is de sleutel: één rij per film
+tmdb,ongeldig imdb_id -> NULL,0,imdb_id hoort tt + cijfers te zijn
+tmdb,geen speelfilm verwijderd,15,onderzoek gaat over speelfilms
+tmdb,budget_usd < 1000 -> NULL,1,TMDb gebruikt 0 of kleine getallen voor 'onbekend'
+tmdb,revenue_usd < 1000 -> NULL,0,TMDb gebruikt 0 of kleine getallen voor 'onbekend'
+wikidata,bo niet in USD -> NULL,55,"geen wisselkoers toegepast, liever onbekend dan fout"
+wikidata,budget niet in USD -> NULL,95,"geen wisselkoers toegepast, liever onbekend dan fout"
+wikidata,rijen samengevoegd tot één per film,593,granulariteit één rij per film
+wikidata,budget_usd_wd < 1000 -> NULL,0,placeholder-waarden
+wikidata,box_office_usd_wd < 1000 -> NULL,1,placeholder-waarden
+deezer,dubbele tmdb_id verwijderd,0,één rij per film
+koppeling,films met budget uit Wikidata aangevuld,18,dekking van budget verhogen
+koppeling,films met opbrengst uit Wikidata aangevuld,14,dekking van opbrengst verhogen
